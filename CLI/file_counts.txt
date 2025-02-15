@@ -1,0 +1,15 @@
+bank.c 3
+binarysearch.py 0
+bubble.py 0
+calculator.c 0
+chat.py 0
+gallery.c 0
+linearsearch.py 0
+mergersort.py 0
+music.c 0
+platform.c 0
+quiz.py 0
+scientific.c 0
+selection.py 0
+weather.c 0
+weather.py 0
